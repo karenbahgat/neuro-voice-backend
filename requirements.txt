@@ -9,7 +9,7 @@ soundfile
 pydub
 joblib
 xgboost
-scikit-learn
+scikit-learn==1.6.1
 passlib[bcrypt]
 email-validator
 praat-parselmouth
