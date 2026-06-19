@@ -1,0 +1,8 @@
+{
+  "TARGET_SR": 16000,
+  "FIXED_DUR": 3.0,
+  "TRIM_TOP_DB": 35,
+  "DO_BANDPASS": true,
+  "DO_NOTCH": true,
+  "DO_DENOISE": false
+}

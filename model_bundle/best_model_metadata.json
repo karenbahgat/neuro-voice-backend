@@ -1,0 +1,6 @@
+{
+  "best_model": "xgboost",
+  "model_file": "xgboost_model.pkl",
+  "feature_selection_file": "feature_order.pkl",
+  "threshold_file": "decision_thresholds.json"
+}

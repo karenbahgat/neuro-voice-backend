@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+pandas
+scipy
+librosa
+soundfile
+pydub
+joblib
+xgboost
+scikit-learn
+passlib[bcrypt]
+email-validator
+praat-parselmouth

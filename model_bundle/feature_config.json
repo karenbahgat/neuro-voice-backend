@@ -1,0 +1,12 @@
+{
+  "selected_features": [
+    "spectral_contrast_3_mean",
+    "mfcc_7_max",
+    "delta2_mfcc_6_std",
+    "mfcc_7_std",
+    "spectral_contrast_2_mean",
+    "shimmer_apq5_pct"
+  ],
+  "feature_count": 6,
+  "model_type": "XGBoost"
+}
